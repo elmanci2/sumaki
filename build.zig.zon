@@ -1,0 +1,13 @@
+.{
+    .name = .sumaki,
+    .version = "0.1.0",
+    .fingerprint = 0x3f78542a9efa176e,
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{
+        .dvui = .{
+            // dvui v0.4.0 (85c4cb4) con un parche: glyphs de color para emojis (ver vendor/dvui/SUMAKI.md).
+            .path = "vendor/dvui",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "assets", "vendor" },
+}
